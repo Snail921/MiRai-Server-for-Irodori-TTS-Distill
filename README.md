@@ -54,11 +54,7 @@ Irodori-TTS-PDD/
 
 ## MiRaiHead 側の接続先
 
-同じ PC では `http://127.0.0.1:5000/`、別端末では起動画面の LAN 用 URL を指定します。両モデルで同じ URL と話者フォルダーを使用します。サーバーには認証機能がないため、LAN 内で使用してください。
-
-## 話者データの配置
-
-たとえば `voices/ミライ.speaker.safetensors` または `voices/ミライ.wav` を配置し、MiRaiHead の `speaker_id` に `ミライ` を指定します。複数の参照音声は `voices/ミライ/01.wav` のようにまとめられます。同じ ID では Speaker Inversion 埋め込み、潜在表現、参照音声の順に優先します。追加した話者は次のリクエストから利用できます。未登録の ID は参照なしで合成されます。
+コンフィグ画面のTTSでIrodori_TTSを指定し、URLにサーバー起動画面の LAN 用 URL を指定します。サーバーには認証機能がないため、LAN 内で使用してください。
 
 ## API
 
